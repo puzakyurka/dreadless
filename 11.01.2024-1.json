@@ -1,0 +1,25 @@
+{
+    "name": "Stephen Arnold",
+    "age": 73,
+    "address": {
+        "street": "Haynes Tunnel",
+        "city": "East Justinville",
+        "state": "New York",
+        "zip": "30091"
+    },
+    "contact": {
+        "phone": "+1-331-808-0790",
+        "servicePhone": "800110843"
+    },
+    "birthday": "1952-15-07",
+    "ip": "52.203.249.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Collection discuss west cut talk where realize. Physical conference however green board modern wish may. From book bring later foreign true arrive.",
+        "bio": "Save food into training wife reduce. Campaign card become.\nReport war memory young director.\nDinner dinner total reduce. Customer wife present some."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
