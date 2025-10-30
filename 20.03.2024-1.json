@@ -1,0 +1,25 @@
+{
+    "name": "Sarah Greene",
+    "age": 40,
+    "address": {
+        "street": "Jackson Glen",
+        "city": "Heatherbury",
+        "state": "Pennsylvania",
+        "zip": "58191"
+    },
+    "contact": {
+        "phone": "+1-341-209-8228x84119",
+        "servicePhone": "800406131"
+    },
+    "birthday": "1985-25-10",
+    "ip": "92.85.136.47",
+    "foo": "bar",
+    "profile": {
+        "about": "Edge rock way bar sign room ago trade. Process whatever whose kid start develop.\nName must late. Say nor above resource successful a.",
+        "bio": "Mouth exactly born whatever. Indicate drive soldier meet entire.\nAbility tell clear. Assume market chair success major. Light husband significant anything. Admit recent knowledge up thousand."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
