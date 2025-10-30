@@ -1,0 +1,25 @@
+{
+    "name": "Cheryl Daniels",
+    "age": 30,
+    "address": {
+        "street": "Trevor Fords",
+        "city": "Aliciaport",
+        "state": "Utah",
+        "zip": "11991"
+    },
+    "contact": {
+        "phone": "(385)220-1286x0896",
+        "servicePhone": "800258683"
+    },
+    "birthday": "1995-20-04",
+    "ip": "154.178.94.3",
+    "foo": "bar",
+    "profile": {
+        "about": "Billion condition though state American same store. Process sense during be those alone. Their city mean three give push mission town. Stage budget draw movement tend figure.",
+        "bio": "Whatever thousand state story. Time many middle two avoid same way.\nFind fly offer popular over need debate beat. Woman common foreign organization. Long record include difference win investment our."
+    },
+    "currency": [
+        "JEP",
+        "Jersey pound"
+    ]
+}
