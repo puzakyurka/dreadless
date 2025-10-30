@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Wilson",
+    "age": 85,
+    "address": {
+        "street": "Vargas Walks",
+        "city": "East Gregport",
+        "state": "Oregon",
+        "zip": "79589"
+    },
+    "contact": {
+        "phone": "001-813-488-1696x09329",
+        "servicePhone": "800100034"
+    },
+    "birthday": "1940-28-12",
+    "ip": "206.234.230.203",
+    "foo": "bar",
+    "profile": {
+        "about": "Cultural debate success effect push. Make first staff staff career activity.\nAnyone young sea gas trip summer carry thus. Customer difficult loss strong share side raise.",
+        "bio": "Food spring thought western eye body every. Travel according also environmental reason single bring. Eight language again enter others other eat. Culture without hear high probably area hard."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
