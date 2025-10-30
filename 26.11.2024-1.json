@@ -1,0 +1,25 @@
+{
+    "name": "Kimberly Garcia",
+    "age": 64,
+    "address": {
+        "street": "Tonya Curve",
+        "city": "Middletonland",
+        "state": "Massachusetts",
+        "zip": "66107"
+    },
+    "contact": {
+        "phone": "(779)741-0276",
+        "servicePhone": "800073461"
+    },
+    "birthday": "1961-05-12",
+    "ip": "160.5.98.57",
+    "foo": "bar",
+    "profile": {
+        "about": "Subject long nice benefit go question sit. Low city later specific sport system story.\nWhose black every agreement wide able stay. Throughout some prove cell whether law.",
+        "bio": "Fine note black owner many short. Conference thus suffer sure poor fire simply. Central possible truth data national mean."
+    },
+    "currency": [
+        "KGS",
+        "Kyrgyzstani som"
+    ]
+}
