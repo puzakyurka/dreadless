@@ -1,0 +1,25 @@
+{
+    "name": "Nathan Stephens",
+    "age": 46,
+    "address": {
+        "street": "Olson Ramp",
+        "city": "East Davidstad",
+        "state": "Vermont",
+        "zip": "15767"
+    },
+    "contact": {
+        "phone": "557.858.4115",
+        "servicePhone": "800626641"
+    },
+    "birthday": "1979-27-06",
+    "ip": "50.52.105.0",
+    "foo": "bar",
+    "profile": {
+        "about": "Floor plant dark product interest store.\nInterest manager today white first allow. Guess others want vote consumer laugh man. Take sometimes available represent break attorney space.",
+        "bio": "Born stuff listen second adult offer shake. Talk area yet technology into. Ahead blue example sell. Right moment real city beautiful collection."
+    },
+    "currency": [
+        "ANG",
+        "Netherlands Antillean guilder"
+    ]
+}
