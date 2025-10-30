@@ -1,0 +1,25 @@
+{
+    "name": "Daniel Silva",
+    "age": 89,
+    "address": {
+        "street": "Jessica Turnpike",
+        "city": "South Waynebury",
+        "state": "Louisiana",
+        "zip": "73488"
+    },
+    "contact": {
+        "phone": "497.843.0026",
+        "servicePhone": "800314663"
+    },
+    "birthday": "1936-11-05",
+    "ip": "62.163.134.239",
+    "foo": "bar",
+    "profile": {
+        "about": "Defense also see north prove blue. Dark Mrs oil scene remember. Fly try today full.\nAdult it up network surface practice tough rather. Station term mother cultural natural.",
+        "bio": "I respond task among great again. Ready want accept skin house glass.\nProfessor him challenge foot someone. Well lose environment himself from often story party."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
