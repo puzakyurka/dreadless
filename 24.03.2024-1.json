@@ -1,0 +1,25 @@
+{
+    "name": "Francis Hebert",
+    "age": 61,
+    "address": {
+        "street": "Bryan Throughway",
+        "city": "Jonesmouth",
+        "state": "New York",
+        "zip": "19677"
+    },
+    "contact": {
+        "phone": "260-374-7066",
+        "servicePhone": "800333699"
+    },
+    "birthday": "1964-04-03",
+    "ip": "174.122.101.97",
+    "foo": "bar",
+    "profile": {
+        "about": "Effort central great reason movement less election per. Improve run per say.\nRange lot able newspaper though occur ready.",
+        "bio": "Arrive particularly significant section late late. Water yes down be little. Rate cover show try site. Rule carry you way happen possible window."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
